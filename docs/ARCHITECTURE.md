@@ -48,7 +48,7 @@ Four things to notice:
   same rules, tools and checks. They only differ in how they get there.
 - **One way back.** Every project reports what it learned, and the method changes on that
   evidence. A good solution found in one project reaches all of them.
-- **The method is itself a project, the seventh.** It has its own repository, tests, versions and
+- **The method is itself a project, the eighth.** It has its own repository, tests, versions and
   audits, it was aligned by its own procedure, and it improves itself through the same loop it
   runs for the other six.
 
@@ -326,7 +326,7 @@ recorded with it.
 
 ---
 
-## 5. The seventh project: a method that improves itself
+## 5. The eighth project: a method that improves itself
 
 The method is run as a project, under its own rules, and its history is the clearest evidence of
 how it works: it gets better from what the projects report, and from auditing itself.

@@ -1,7 +1,7 @@
 # The Streanga Method — working with Claude (Claude Code and claude.ai)
 
 An HR and payroll specialist's method for building software with Claude, developed over six
-months of work on seven real projects: five products, a prototype, and the method itself. Built for and tested
+months of work on eight real projects: five products, two prototypes, and the method itself. Built for and tested
 only with Claude.
 
 The Streanga Method is a complete way of working with Claude, from the first idea to a tested,
@@ -9,7 +9,7 @@ maintained product. It covers both places where the work happens, **claude.ai**,
 researched, debated and decided, and **Claude Code**, where they are built, verified and kept in
 order from one session to the next. It has a path for **new projects**, which start on the method
 from their first commit, and for **existing projects**, which are brought onto it without losing
-anything they already have. It runs the five products and the prototype, and it is the seventh project itself:
+anything they already have. It runs the five products and the two prototypes, and it is the eighth project itself:
 maintained under its own rules, with its own tooling, tests, audits and release history, and
 improved by the same loop it runs for the others.
 
@@ -80,7 +80,7 @@ Measured on the projects, from session transcripts, test runs and version histor
   tenth of all it processed.
 - **An automated test suite in every project**, the method included: 410 tests on SkyRoll,
   written from the 71 independent recalculations and the guards already built into its engine;
-  514 on Agent 051; 320 on HarnessCraft; 273 for the method's own tools.
+  514 on Agent 051; 320 on HarnessCraft; 1,722 on MyMoneyLab; 287 for the method's own tools.
 - **Mechanisms hold where text does not.** An audit of the five products against their own rules
   found 26 breaches of rules that existed only as written instructions, and none of any rule
   backed by a permission, a check or a test. On one project, a commit convention went from 20
@@ -97,19 +97,20 @@ Measured on the projects, from session transcripts, test runs and version histor
 | | |
 |---|---|
 | Time | six months, from the first project built in claude.ai to the method in its current form |
-| Operating manual for Claude Code | 2,828 lines, with its templates in separate files and a catalogue of twenty-one verification and five architecture patterns |
+| Operating manual for Claude Code | 2,845 lines, with its templates in separate files and a catalogue of twenty-one verification and five architecture patterns |
 | Working instructions for claude.ai | a full project prompt of 45 rules in three modes, reviewed over five rounds by an independent model |
-| The method's own tooling | 273 automated tests, all passing |
+| The method's own tooling | 287 automated tests, all passing |
 | Versions of the method | twelve, from version 1 to version 3 |
 | Written feedback | 38 reports and conversation records, from the projects, from real chat conversations and from independent reviews |
-| The seven projects | 2,108 commits: 1,414 in the other six projects, 694 in the method |
+| The eight projects | 3,547 commits: 2,835 in the other seven projects, 712 in the method |
 
-Figures read on 27 October 2026.
+Figures read on 14 December 2026.
 
-## The seven projects
+## The eight projects
 
-The five products and HarnessCraft are public; their test counts were taken by running each suite
-on a fresh clone of the public repository, on 8 October 2026 and, for HarnessCraft, on 27 October.
+The five products, HarnessCraft and MyMoneyLab are public; their test counts were taken by running
+each suite on a fresh clone of the public repository, on 8 October 2026, for HarnessCraft on
+27 October and for MyMoneyLab on 14 December.
 The method is private: this repository presents its architecture, principles and results.
 
 | Project | What it does | Tests in the public repository |
@@ -120,7 +121,8 @@ The method is private: this repository presents its architecture, principles and
 | [Iris](https://github.com/Mihai-Streanga/Iris-public) | Local voice dictation for Windows: speech recognition on your own machine, text typed wherever the cursor is | 31, plus a corpus of recorded clips with an automatic verdict |
 | [Mih.AI](https://github.com/Mihai-Streanga/DigitalTwin-public) | A personal digital twin: a local web app where you talk, by keyboard or by voice, with a model prompted from one person's writing | 23 |
 | [HarnessCraft](https://github.com/Mihai-Streanga/HarnessCraft-public) | A prototype that assesses skill in working with AI, built to help recruiters: scores from a candidate's projects, a practical test and an interview, with an interview guide. The first project started on the method from its first commit. | 281, plus 2 skipped with the reason: one needs private files, one is the author's own case |
-| [The method](docs/ARCHITECTURE.md#5-the-seventh-project-a-method-that-improves-itself) | The method itself, run as a project: twelve versions, its own alignment, audits and toolkit, and the feedback loop that improves it | 273, in its private repository |
+| [MyMoneyLab](https://github.com/Mihai-Streanga/MyMoneyLab-public) | A personal investing lab for Romanian government bonds and Bucharest Stock Exchange shares: the real cost of every order, bond yields and liquidity, a score for each company and for the economy, every figure with its formula or source. Runs on an invented portfolio; not investment advice. Started on the method from its first commit. | 1,680, plus 13 skipped with the reason: 11 need the private repository's files or tools, 2 need local data that is not in git |
+| [The method](docs/ARCHITECTURE.md#5-the-eighth-project-a-method-that-improves-itself) | The method itself, run as a project: twelve versions, its own alignment, audits and toolkit, and the feedback loop that improves it | 287, in its private repository |
 
 Each product repository holds, at its root, the instructions Claude Code reads when it works
 there: the project's map, commands and rules, for example in

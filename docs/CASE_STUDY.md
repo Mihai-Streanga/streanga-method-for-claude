@@ -185,7 +185,7 @@ set-up of the same fictional project version 3 read 33,500 tokens of it, against
 version 2.1. Set-up gained five safeguards, each shown working before the project starts, and
 the chat side gained a review mode that now comes before every version. An audit of the whole
 method came first: 40 findings, each applied or decided by the author. The
-[architecture](ARCHITECTURE.md#5-the-seventh-project-a-method-that-improves-itself) shows the loop
+[architecture](ARCHITECTURE.md#5-the-eighth-project-a-method-that-improves-itself) shows the loop
 behind it.
 
 # Part 2. A new project: HarnessCraft, on the method from its first commit
