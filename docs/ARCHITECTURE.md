@@ -50,7 +50,7 @@ Four things to notice:
   evidence. A good solution found in one project reaches all of them.
 - **The method is itself a project, the eighth.** It has its own repository, tests, versions and
   audits, it was aligned by its own procedure, and it improves itself through the same loop it
-  runs for the other six.
+  runs for the others.
 
 ---
 
@@ -339,11 +339,12 @@ how it works: it gets better from what the projects report, and from auditing it
 | **Version 2.0** | 8 October | A two-day audit of the whole method produced 68 findings, and every one that called for a change was applied. The chat side, the bridge to code and the quality review became part of the method. |
 | **Version 2.1** | 10 October | The chat side after its first real use, one conversation in each mode, analysed from the exported transcripts: the author confirms the end, the gate is checked on the text, choices are asked in plain text, and project mode starts from the problem. Public texts that promise something about a repository are now checked against what was published. A second real conversation, in project mode, showed the fixes holding and added two more: one decision per message, readable on its own, and anything close to the idea read at its primary source. |
 | **Version 3** | 26 October | Set-up gained five safeguards for the moments that matter most in a working session, and each is shown working before the project starts. The files every project copies now live as templates of their own, so the manual is 2,826 lines instead of 4,578. In a trial set-up of the same fictional project, version 3 read 33,500 tokens of the manual, against 76,800 on version 2.1, and built everything version 2.1 built, with more besides. The chat side gained a third mode, a review of a built project against its starting idea, which now comes before every version. An audit before the release went through the whole method: 40 findings, each applied or decided by the author. HarnessCraft's notes to the method, numbered HC1 to HC56, were worked through for this version, among them the commit check that asks for a test with every change to a product's code. |
+| **Version 3.1** | 22 December | What MyMoneyLab, started on version 3, taught over its first two versions, together with early notes from two newer projects. The toolkit gained a tool that prepares and checks a project's public copy, a structural check for Python code, a clean-up of downloaded files the code no longer uses, a progress display for long audits, and a guard on releases. Moving to a new Claude model became a fixed step: the model is studied at its source and tried on real work before the method's next version. In the first such trial, on code with twelve planted defects, Claude Opus 5.5 and Opus 5.6 each found all twelve. The whole method was then audited again on Opus 5.6, and the method's own tests, now 447, run in about a minute instead of six. |
 
 **The loop that drives it.** A project reports what it learned. A proposal enters the method only
 together with what will enforce it: a test, a tool, a step in a command, a permission; until then
 it waits on a list of candidates. The projects are then updated to the new version, use it, and
-report again. Thirty-eight written reports and conversation records have gone round this loop so
+report again. Forty-two written reports and conversation records have gone round this loop so
 far.
 
 **It grows by getting smaller.** Between version 1 and version 2.0 the operating manual went from

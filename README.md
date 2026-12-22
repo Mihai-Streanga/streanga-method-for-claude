@@ -80,7 +80,7 @@ Measured on the projects, from session transcripts, test runs and version histor
   tenth of all it processed.
 - **An automated test suite in every project**, the method included: 410 tests on SkyRoll,
   written from the 71 independent recalculations and the guards already built into its engine;
-  514 on Agent 051; 320 on HarnessCraft; 1,722 on MyMoneyLab; 287 for the method's own tools.
+  514 on Agent 051; 320 on HarnessCraft; 1,722 on MyMoneyLab; 447 for the method's own tools.
 - **Mechanisms hold where text does not.** An audit of the five products against their own rules
   found 26 breaches of rules that existed only as written instructions, and none of any rule
   backed by a permission, a check or a test. On one project, a commit convention went from 20
@@ -90,21 +90,22 @@ Measured on the projects, from session transcripts, test runs and version histor
   method: 68 findings, and every one that called for a change applied. On the way the manual
   shrank from 5,793 lines to about 4,500 while gaining the chat side, the quality review and a
   toolkit covered by 61 tests. Version 3, on 26 October, cut what a new project's set-up reads
-  from the manual by more than half.
+  from the manual by more than half. Version 3.1, on 22 December, brought in what MyMoneyLab
+  taught over its first two versions, and a new audit of the method on Claude Opus 5.6.
 
 ## Scale
 
 | | |
 |---|---|
 | Time | six months, from the first project built in claude.ai to the method in its current form |
-| Operating manual for Claude Code | 2,845 lines, with its templates in separate files and a catalogue of twenty-one verification and five architecture patterns |
+| Operating manual for Claude Code | 2,905 lines, with its templates in separate files and a catalogue of twenty-one verification and five architecture patterns |
 | Working instructions for claude.ai | a full project prompt of 45 rules in three modes, reviewed over five rounds by an independent model |
-| The method's own tooling | 287 automated tests, all passing |
-| Versions of the method | twelve, from version 1 to version 3 |
-| Written feedback | 38 reports and conversation records, from the projects, from real chat conversations and from independent reviews |
-| The eight projects | 3,547 commits: 2,835 in the other seven projects, 712 in the method |
+| The method's own tooling | 447 automated tests, all passing |
+| Versions of the method | thirteen, from version 1 to version 3.1 |
+| Written feedback | 42 reports and conversation records, from the projects, from real chat conversations and from independent reviews |
+| The eight projects | 3,606 commits: 2,839 in the other seven projects, 767 in the method |
 
-Figures read on 14 December 2026.
+Figures read on 22 December 2026.
 
 ## The eight projects
 
@@ -122,7 +123,7 @@ The method is private: this repository presents its architecture, principles and
 | [Mih.AI](https://github.com/Mihai-Streanga/DigitalTwin-public) | A personal digital twin: a local web app where you talk, by keyboard or by voice, with a model prompted from one person's writing | 23 |
 | [HarnessCraft](https://github.com/Mihai-Streanga/HarnessCraft-public) | A prototype that assesses skill in working with AI, built to help recruiters: scores from a candidate's projects, a practical test and an interview, with an interview guide. The first project started on the method from its first commit. | 281, plus 2 skipped with the reason: one needs private files, one is the author's own case |
 | [MyMoneyLab](https://github.com/Mihai-Streanga/MyMoneyLab-public) | A personal investing lab for Romanian government bonds and Bucharest Stock Exchange shares: the real cost of every order, bond yields and liquidity, a score for each company and for the economy, every figure with its formula or source. Runs on an invented portfolio; not investment advice. Started on the method from its first commit. | 1,680, plus 13 skipped with the reason: 11 need the private repository's files or tools, 2 need local data that is not in git |
-| [The method](docs/ARCHITECTURE.md#5-the-eighth-project-a-method-that-improves-itself) | The method itself, run as a project: twelve versions, its own alignment, audits and toolkit, and the feedback loop that improves it | 287, in its private repository |
+| [The method](docs/ARCHITECTURE.md#5-the-eighth-project-a-method-that-improves-itself) | The method itself, run as a project: thirteen versions, its own alignment, audits and toolkit, and the feedback loop that improves it | 447, in its private repository |
 
 Each product repository holds, at its root, the instructions Claude Code reads when it works
 there: the project's map, commands and rules, for example in

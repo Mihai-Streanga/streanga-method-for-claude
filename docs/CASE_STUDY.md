@@ -15,7 +15,7 @@ skill in working with AI, was debated in claude.ai and set up on version 2.1 of 
 first day what the others gained through alignment, and it is where the method shows its full
 value.
 
-All seven move to version 3 next. This page shows what changed, with the numbers and how they
+This page shows what changed, with the numbers and how they
 were taken: first for the projects brought onto the method, then for the one that started on it.
 
 # Part 1. Existing projects, brought onto the method
@@ -186,7 +186,7 @@ version 2.1. Set-up gained five safeguards, each shown working before the projec
 the chat side gained a review mode that now comes before every version. An audit of the whole
 method came first: 40 findings, each applied or decided by the author. The
 [architecture](ARCHITECTURE.md#5-the-eighth-project-a-method-that-improves-itself) shows the loop
-behind it.
+behind it, and what version 3.1 added on 22 December.
 
 # Part 2. A new project: HarnessCraft, on the method from its first commit
 
