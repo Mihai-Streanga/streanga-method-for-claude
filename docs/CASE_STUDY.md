@@ -63,7 +63,7 @@ method's own repository on 8 October, the day version 2.0 was completed.
 | Project | Verification before the method | Automated tests today, private repository | Public repository |
 |---|---|---|---|
 | Agent 051 | 399 automated tests | 514 | 451 |
-| JA.S.Mine | no automated suite | 8 test scripts | 49 checks in four suites, plus an integration test with Agent 051 |
+| JA.S.Mine | no automated suite | 8 test scripts | 107 checks in five suites, plus an integration test with Agent 051 |
 | Iris | a corpus of 52 recorded clips with an automatic verdict | 32, plus the corpus | 31 |
 | Mih.AI | no automated suite | 24 | 23 |
 | SkyRoll | 71 independent recalculations and numbered guards inside the engine, plus a regression fingerprint on reference files | 410 | 50, on the demonstration engine |

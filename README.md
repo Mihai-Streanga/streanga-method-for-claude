@@ -111,14 +111,14 @@ Figures read on 22 December 2026.
 
 The five products, HarnessCraft and MyMoneyLab are public; their test counts were taken by running
 each suite on a fresh clone of the public repository, on 8 October 2026, for HarnessCraft on
-27 October and for MyMoneyLab on 14 December.
+27 October, for MyMoneyLab on 14 December and for JA.S.Mine on 24 December.
 The method is private: this repository presents its architecture, principles and results.
 
 | Project | What it does | Tests in the public repository |
 |---|---|---|
 | [SkyRoll](https://github.com/Mihai-Streanga/SkyRoll-public) | Monthly payroll verification: every figure recomputed independently, guards that stop a run on a bad input file. The public repository shows the architecture and a demonstration engine on synthetic data. The first project, designed in claude.ai. | 50 |
 | [Agent 051](https://github.com/Mihai-Streanga/Agent051-public) | Reads job alert emails, checks every listing against your own criteria and ends with a short briefing of what is new and relevant | 451 |
-| [JA.S.Mine](https://github.com/Mihai-Streanga/Jasmine-public) | A personal assistant that runs full-screen on a Windows laptop, with rooms for mail, news, a log of facts and three conversation styles | 49 checks in four suites, plus an integration test with Agent 051 |
+| [JA.S.Mine](https://github.com/Mihai-Streanga/Jasmine-public) | A personal assistant that runs full-screen on a Windows laptop, with rooms for mail, news, a log of facts and three conversation styles | 107 checks in five suites, plus an integration test with Agent 051 |
 | [Iris](https://github.com/Mihai-Streanga/Iris-public) | Local voice dictation for Windows: speech recognition on your own machine, text typed wherever the cursor is | 31, plus a corpus of recorded clips with an automatic verdict |
 | [Mih.AI](https://github.com/Mihai-Streanga/DigitalTwin-public) | A personal digital twin: a local web app where you talk, by keyboard or by voice, with a model prompted from one person's writing | 23 |
 | [HarnessCraft](https://github.com/Mihai-Streanga/HarnessCraft-public) | A prototype that assesses skill in working with AI, built to help recruiters: scores from a candidate's projects, a practical test and an interview, with an interview guide. The first project started on the method from its first commit. | 281, plus 2 skipped with the reason: one needs private files, one is the author's own case |
